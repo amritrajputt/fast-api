@@ -1,5 +1,7 @@
 from fastapi import FastAPI
 from models import Product
+from db import session 
+
 app = FastAPI()
 
 @app.get("/")
@@ -12,6 +14,7 @@ products = [
 ]
 @app.get("/getallproducts")
 def get_all_prods():
+    db.que
     return products
 
 @app.get("/productbyid/{id}")
