@@ -4,6 +4,7 @@ from models import Product
 from db import SessionLocal, get_db, engine
 import db_models
 from db_models import Base
+from sqlalchemy.orm import session
 
 app = FastAPI()
 Base.metadata.create_all(bind=engine)
